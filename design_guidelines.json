@@ -1,0 +1,177 @@
+{
+  "theme": "light",
+  "archetype": "4 (Swiss & High-Contrast) + Premium Corporate Enterprise",
+  "brand_identity": {
+    "name": "Pramanik Logistics",
+    "tagline": "Delivering Trust Across India",
+    "vibe": "Objective, Authoritative, Premium, Trustworthy, High-Performance"
+  },
+  "colors": {
+    "primary": {
+      "DEFAULT": "#0052CC",
+      "hover": "#0040A8",
+      "light": "#E5F0FF"
+    },
+    "secondary": {
+      "DEFAULT": "#FF8C00",
+      "hover": "#E67E00",
+      "light": "#FFF3E5"
+    },
+    "background": {
+      "default": "#FFFFFF",
+      "alt": "#F8FAFC",
+      "dark": "#0F172A"
+    },
+    "text": {
+      "primary": "#0F172A",
+      "secondary": "#475569",
+      "inverse": "#FFFFFF",
+      "accent": "#0052CC"
+    },
+    "border": {
+      "light": "#E2E8F0",
+      "default": "#CBD5E1",
+      "focus": "#0052CC"
+    }
+  },
+  "typography": {
+    "instructions": "Use next/font/google or standard HTML imports. Never use generic Inter/Roboto.",
+    "fonts": {
+      "heading": "Outfit",
+      "body": "Plus Jakarta Sans"
+    },
+    "scale": {
+      "h1": "text-5xl md:text-6xl lg:text-[64px] font-bold tracking-tight leading-[1.1]",
+      "h2": "text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight leading-[1.2]",
+      "h3": "text-2xl md:text-3xl font-semibold tracking-tight",
+      "h4": "text-xl font-semibold tracking-tight",
+      "body_lg": "text-lg leading-relaxed",
+      "body": "text-base leading-relaxed",
+      "small": "text-sm tracking-wide font-medium"
+    }
+  },
+  "spacing": {
+    "section_gap": "py-24 md:py-32",
+    "container_padding": "px-4 md:px-8 lg:px-12",
+    "grid_gap": "gap-8 md:gap-12"
+  },
+  "premium_touches": {
+    "glassmorphism": "Use backdrop-blur-xl bg-white/80 for sticky headers and floating elements. Add border-b border-white/20 for optical clarity.",
+    "shadows": {
+      "card": "shadow-[0_8px_30px_rgb(0,0,0,0.04)]",
+      "card_hover": "shadow-[0_20px_40px_rgb(0,0,0,0.08)]",
+      "button": "shadow-[0_4px_14px_0_rgb(0,82,204,0.39)]"
+    },
+    "borders": "1px solid #E2E8F0 on cards, transitioning to #0052CC/30 on hover."
+  },
+  "components": {
+    "button": {
+      "primary": "bg-[#0052CC] text-white hover:bg-[#FF8C00] transition-colors duration-300 rounded-full px-8 py-4 font-semibold shadow-lg hover:shadow-xl",
+      "secondary": "bg-transparent text-[#0F172A] border border-[#CBD5E1] hover:border-[#0052CC] hover:text-[#0052CC] transition-all duration-300 rounded-full px-8 py-4 font-semibold"
+    },
+    "card": {
+      "base": "bg-white rounded-2xl border border-slate-100 shadow-[0_8px_30px_rgb(0,0,0,0.04)] p-8 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_20px_40px_rgb(0,0,0,0.08)] hover:border-[#0052CC]/20"
+    },
+    "input": {
+      "base": "w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#0052CC]/20 focus:border-[#0052CC] transition-all text-slate-900"
+    },
+    "badge": {
+      "base": "inline-flex items-center px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-[#E5F0FF] text-[#0052CC]"
+    }
+  },
+  "motion_and_animations": {
+    "library": "framer-motion",
+    "viewport_config": "{ once: true, margin: '-100px' }",
+    "animations": {
+      "fade_up": "initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}",
+      "stagger_children": "initial='hidden' whileInView='visible' variants={{ visible: { transition: { staggerChildren: 0.1 } } }}",
+      "child_fade_up": "variants={{ hidden: { opacity: 0, y: 20 }, visible: { opacity: 1, y: 0, transition: { duration: 0.5 } } }}"
+    },
+    "micro_interactions": "Scale icons to 1.1 on hover. Buttons should have an active scale of 0.98."
+  },
+  "media_urls": {
+    "hero_background": {
+      "url": "https://images.pexels.com/photos/20922619/pexels-photo-20922619.jpeg",
+      "description": "Ashok Leyland semi-truck transporting goods on a busy Indian highway at twilight."
+    },
+    "about_section": {
+      "url": "https://images.unsplash.com/photo-1553413077-190dd305871c",
+      "description": "Large warehouse interior representing established logistics infrastructure."
+    },
+    "services_fleet": {
+      "url": "https://images.pexels.com/photos/29057949/pexels-photo-29057949.jpeg",
+      "description": "White truck on expressway transporting goods."
+    },
+    "industries_manufacturing": {
+      "url": "https://images.unsplash.com/photo-1496247749665-49cf5b1022e9",
+      "description": "Interior of large industrial factory (Steel/Cement/Manufacturing)."
+    },
+    "industries_container": {
+      "url": "https://images.unsplash.com/photo-1494412519320-aa613dfb7738",
+      "description": "Aerial view of shipping container yard."
+    }
+  },
+  "section_blueprint": [
+    {
+      "name": "Header",
+      "type": "Sticky Nav",
+      "details": "Glassmorphism background (backdrop-blur-xl bg-white/80). Logo on left. Navigation links in center. 'Get Quote' primary button on right. Hidden hamburger for mobile."
+    },
+    {
+      "name": "Hero Section",
+      "type": "Full-screen Immersive",
+      "details": "Background image: hero_background. Overlay: bg-slate-900/60 to bg-slate-900/40 gradient. Text: White. H1: 'Delivering Trust Across India'. Subtitle: PAN India logistics services. Animated statistics counter at the bottom of the hero (5000+ deliveries, 100+ partners, 28+ states, 24x7 support)."
+    },
+    {
+      "name": "About Us",
+      "type": "Split Layout",
+      "details": "Left: Text emphasizing 'Trusted transport partner network in Chandrapur, Maharashtra'. Right: Image of about_section with a subtle floating statistics card overlapping the image edge."
+    },
+    {
+      "name": "Services",
+      "type": "Bento Grid",
+      "details": "Display FTL, PTL, Industrial, Machinery, Agricultural, Construction Material, Container, Express Delivery, Dedicated Vehicle. Use clean cards with Lucide icons (in Royal Blue)."
+    },
+    {
+      "name": "Truck Types",
+      "type": "Carousel or Grid",
+      "details": "Pickup, Tata Ace, 14ft, 17ft, 20ft, 22ft, Container, Trailer, Open Body, Closed Body. Display as minimalist cards showing truck dimensions and capacity."
+    },
+    {
+      "name": "Why Choose Us",
+      "type": "Feature Grid",
+      "details": "PAN India Coverage, Affordable Pricing, Trusted Network, 24x7 Support, On-Time Delivery, Safe Transportation, Quick Response. Use a soft bg-slate-50 section background."
+    },
+    {
+      "name": "Industries Served",
+      "type": "Image Cards with Overlays",
+      "details": "Steel, Cement, Agriculture, Retail, Manufacturing, Automobile, Electronics, Pharmaceutical. Use large images with dark gradients at the bottom for text readability."
+    },
+    {
+      "name": "Process (4-Steps)",
+      "type": "Horizontal Timeline",
+      "details": "Inquiry -> Arrange Truck -> Pickup -> Delivery. Connecting lines between steps, animated sequentially on scroll."
+    },
+    {
+      "name": "Quote Request Form",
+      "type": "Split Layout",
+      "details": "Left: Contact info & Trust badges. Right: Elevated Card containing the Form (Name, Company, Mobile, Pickup, Delivery, Goods Type, Weight, Truck Type, Message). Primary button to submit."
+    },
+    {
+      "name": "Testimonials",
+      "type": "Slider/Carousel",
+      "details": "8 testimonials inside elegant cards. Highlight quotes with a large, pale Royal Blue quote mark icon."
+    },
+    {
+      "name": "FAQ",
+      "type": "Accordion",
+      "details": "10 questions. Clean borders separating items, plus icon rotating to minus on open."
+    },
+    {
+      "name": "Footer",
+      "type": "Dark Mode",
+      "details": "bg-[#0F172A] text-slate-300. 4 columns: Brand info, Quick Links, Services, Contact. Bottom bar for copyright."
+    }
+  ],
+  "testing_requirements": "All interactive elements MUST include a data-testid attribute formatted as kebab-case, role-based (e.g., data-testid='get-quote-button')."
+}
