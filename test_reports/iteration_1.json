@@ -1,0 +1,32 @@
+{
+  "summary": "First iteration smoke test of Pramanik Logistics site. Backend (health, quotes create/list/validation, contact, status) all working. Frontend home page renders all key sections, header CTA scrolls to quote, quote form submits successfully (POST /api/quotes -> 201, email_sent=false), success toast appears, form resets, FAQ accordion opens, testimonials prev/next changes content, mobile menu opens at 390px viewport. One minor finding: empty-form submit does NOT show the sonner 'Please fill in all required fields' toast because inputs use HTML5 'required' attribute which triggers browser-native validation first, short-circuiting the JS handler. Validation effectively works (no bad data submitted) but spec-described toast text never appears.",
+  "tested_scope": ["backend", "frontend", "integration"],
+  "passed": [
+    "GET /api/health -> 200 {status: ok}",
+    "POST /api/quotes with required fields -> 201, returns id, status='new', email_sent=false, created_at",
+    "POST /api/quotes with missing fields -> 422",
+    "GET /api/quotes -> 200, sorted desc by created_at, no _id leakage",
+    "POST /api/contact -> 201 with id and created_at",
+    "POST/GET /api/status -> 200 (existing endpoints intact)",
+    "Homepage loads with all sections: header, brand-logo, hero, quote-section, quote-form, testimonials-section, faq-section, site-footer",
+    "Header 'Get Quote' button scrolls to quote form",
+    "Quote form end-to-end: fills required fields -> POST /api/quotes 201 -> success toast 'Quote request received' -> form resets",
+    "FAQ accordion item 0 toggles to data-state=open on click",
+    "Testimonials next button changes the displayed testimonial card",
+    "Mobile menu toggle opens nav menu at <1024px viewport"
+  ],
+  "failed": [
+    {
+      "area": "frontend/QuoteForm.jsx",
+      "issue": "Sonner toast 'Please fill in all required fields' does not appear on empty submit because input fields have HTML5 'required' attribute which prevents form submission natively, so the JS validation block that calls toast.error never runs.",
+      "evidence": "Playwright click on quote-submit-button with all empty fields; no 'Please fill' text appeared in DOM. Code confirms inputs have 'required' attr (lines 117/125/133/137/141 in QuoteForm.jsx) which short-circuits the onSubmit handler.",
+      "priority": "LOW"
+    }
+  ],
+  "action_items": [
+    "Optional: Remove 'required' attribute from quote-form inputs OR add noValidate to <form> so the JS-side validation + sonner toast triggers as specified. Current behavior still blocks invalid submissions (no data corruption) — purely a UX/spec parity issue."
+  ],
+  "success_rate": {"backend": "100%", "frontend": "92%"},
+  "retest_needed": false,
+  "full_testing_deferred": true
+}
