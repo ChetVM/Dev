@@ -21,7 +21,7 @@ const INITIAL = {
 };
 
 const inputCls =
-  "w-full bg-white border border-slate-200 rounded-xl px-4 py-3 text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-[#0052CC]/25 focus:border-[#0052CC] transition";
+  "w-full bg-white border border-slate-200 rounded-md px-4 py-3 text-[15px] text-[#0B1F3A] placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-[#0B1F3A]/20 focus:border-[#0B1F3A] transition";
 
 const labelCls = "block text-xs font-semibold uppercase tracking-[0.12em] text-slate-600 mb-1.5";
 
@@ -64,12 +64,12 @@ const QuoteForm = () => {
           transition={{ duration: 0.6 }}
           className="lg:col-span-2"
         >
-          <div className="inline-flex items-center px-3 py-1 rounded-full bg-[#E5F0FF] text-[#0052CC] text-xs font-bold uppercase tracking-[0.18em]">
-            Get a Quote
+          <div className="flex items-center text-[11px] font-semibold uppercase tracking-[0.24em] text-slate-500">
+            <span className="eyebrow-rule" /> Get a quote
           </div>
-          <h2 className="mt-4 font-display text-4xl md:text-5xl font-bold tracking-tight text-slate-900 leading-tight">
+          <h2 className="mt-4 font-display text-4xl md:text-5xl font-bold tracking-tight text-[#0B1F3A] leading-[1.1]">
             Tell us your shipment. <br />
-            <span className="gradient-text">We’ll arrange the rest.</span>
+            We&apos;ll arrange the rest.
           </h2>
           <p className="mt-5 text-slate-600 text-lg">
             Share a few details and our coordination desk will revert with a transparent quote and ETA — typically within a few business hours.
@@ -81,20 +81,20 @@ const QuoteForm = () => {
               { icon: Clock, title: "Quick Turnaround", desc: "Quotes within a few hours" },
               { icon: BadgeCheck, title: "Transparent Pricing", desc: "No hidden fees, market-best rates" },
             ].map(({ icon: Icon, title, desc }) => (
-              <div key={title} className="flex items-center gap-3 rounded-2xl border border-slate-100 bg-white p-4 shadow-premium">
-                <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[#0052CC] text-white">
-                  <Icon className="h-5 w-5" />
+              <div key={title} className="flex items-center gap-3 rounded-lg border border-slate-100 bg-white p-4 shadow-card">
+                <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-md bg-[#0B1F3A] text-white">
+                  <Icon className="h-4 w-4" />
                 </span>
                 <div>
-                  <div className="text-sm font-semibold text-slate-900">{title}</div>
-                  <div className="text-sm text-slate-500">{desc}</div>
+                  <div className="text-sm font-semibold text-[#0B1F3A]">{title}</div>
+                  <div className="text-[13px] text-slate-500">{desc}</div>
                 </div>
               </div>
             ))}
           </div>
 
-          <div className="mt-8 rounded-2xl bg-slate-900 text-white p-6">
-            <div className="text-xs font-bold uppercase tracking-[0.2em] text-[#FF8C00]">Direct Line</div>
+          <div className="mt-8 rounded-xl bg-[#0B1F3A] text-white p-6">
+            <div className="text-[11px] font-semibold uppercase tracking-[0.22em] text-white/60">Direct Line</div>
             <a href={`tel:${COMPANY.phone}`} className="mt-2 block font-display text-2xl font-bold">
               {COMPANY.phone}
             </a>
@@ -109,7 +109,7 @@ const QuoteForm = () => {
           viewport={{ once: true, margin: "-80px" }}
           transition={{ duration: 0.6, delay: 0.1 }}
           data-testid="quote-form"
-          className="lg:col-span-3 rounded-3xl border border-slate-100 bg-slate-50/50 p-6 md:p-8 shadow-premium"
+          className="lg:col-span-3 rounded-xl border border-slate-100 bg-white p-6 md:p-8 shadow-card"
         >
           <div className="grid sm:grid-cols-2 gap-4">
             <div>
@@ -163,7 +163,7 @@ const QuoteForm = () => {
             type="submit"
             disabled={loading}
             data-testid="quote-submit-button"
-            className="mt-6 inline-flex items-center justify-center gap-2 w-full sm:w-auto rounded-full bg-[#0052CC] px-8 py-4 text-base font-semibold text-white shadow-cta transition-all hover:bg-[#FF8C00] hover:shadow-[0_12px_30px_rgba(255,140,0,0.45)] disabled:opacity-70 disabled:cursor-not-allowed active:scale-[0.98]"
+            className="mt-6 inline-flex items-center justify-center gap-2 w-full sm:w-auto rounded-md bg-[#F58220] px-8 py-3.5 text-[15px] font-semibold text-white shadow-cta transition-all hover:bg-[#E27411] hover:-translate-y-0.5 disabled:opacity-70 disabled:cursor-not-allowed"
           >
             {loading ? "Sending…" : "Request Quote"}
             <ArrowRight className="h-5 w-5" />

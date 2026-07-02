@@ -12,9 +12,7 @@ const socials = [
 
 const Footer = () => {
   return (
-    <footer data-testid="site-footer" className="relative bg-[#0B1220] text-slate-300 pt-20 pb-8 overflow-hidden">
-      <div className="absolute inset-0 bg-[radial-gradient(50%_40%_at_15%_0%,rgba(0,82,204,0.25),transparent_60%)] pointer-events-none" />
-      <div className="absolute inset-0 bg-[radial-gradient(40%_35%_at_85%_15%,rgba(255,140,0,0.18),transparent_60%)] pointer-events-none" />
+    <footer data-testid="site-footer" className="relative bg-[#0B1F3A] text-slate-300 pt-20 pb-8 overflow-hidden">
 
       <div className="relative mx-auto max-w-7xl px-4 md:px-8">
         <div className="grid lg:grid-cols-5 gap-10">
@@ -34,7 +32,7 @@ const Footer = () => {
                   rel="noopener noreferrer"
                   aria-label={label}
                   data-testid={`footer-social-${label.toLowerCase()}`}
-                  className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/10 bg-white/5 text-white hover:bg-[#0052CC] hover:border-[#0052CC] transition"
+                  className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-white/10 bg-white/5 text-white hover:bg-[#F58220] hover:border-[#F58220] transition"
                 >
                   <Icon className="h-4 w-4" />
                 </a>
@@ -47,7 +45,7 @@ const Footer = () => {
             <ul className="mt-4 space-y-2.5">
               {NAV.map((n) => (
                 <li key={n.href}>
-                  <a href={n.href} className="text-slate-400 hover:text-[#FF8C00] transition">
+                  <a href={n.href} className="text-slate-400 hover:text-white transition">
                     {n.label}
                   </a>
                 </li>
@@ -60,7 +58,7 @@ const Footer = () => {
             <ul className="mt-4 space-y-2.5">
               {SERVICES.slice(0, 7).map((s) => (
                 <li key={s.title}>
-                  <a href="#services" className="text-slate-400 hover:text-[#FF8C00] transition">
+                  <a href="#services" className="text-slate-400 hover:text-white transition">
                     {s.title}
                   </a>
                 </li>
@@ -72,15 +70,15 @@ const Footer = () => {
             <h4 className="font-display text-sm font-bold uppercase tracking-[0.18em] text-white">Contact</h4>
             <ul className="mt-4 space-y-3">
               <li className="flex items-start gap-3 text-slate-400">
-                <MapPin className="h-4 w-4 mt-0.5 text-[#FF8C00] shrink-0" />
+                <MapPin className="h-4 w-4 mt-0.5 text-[#F58220] shrink-0" />
                 <span>{COMPANY.address}</span>
               </li>
               <li className="flex items-center gap-3 text-slate-400">
-                <Phone className="h-4 w-4 text-[#FF8C00]" />
+                <Phone className="h-4 w-4 text-[#F58220]" />
                 <a href={`tel:${COMPANY.phone}`} className="hover:text-white">{COMPANY.phone}</a>
               </li>
               <li className="flex items-center gap-3 text-slate-400">
-                <Mail className="h-4 w-4 text-[#FF8C00]" />
+                <Mail className="h-4 w-4 text-[#F58220]" />
                 <a href={`mailto:${COMPANY.email}`} className="hover:text-white">{COMPANY.email}</a>
               </li>
             </ul>

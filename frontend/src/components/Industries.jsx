@@ -4,15 +4,15 @@ import { INDUSTRIES } from "@/data/content";
 
 const Industries = () => {
   return (
-    <section id="industries" data-testid="industries-section" className="py-24 md:py-32 bg-white">
+    <section id="industries" data-testid="industries-section" className="py-24 md:py-32 bg-[#F8FAFC]">
       <div className="mx-auto max-w-7xl px-4 md:px-8">
         <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-14">
           <div>
-            <div className="inline-flex items-center px-3 py-1 rounded-full bg-[#E5F0FF] text-[#0052CC] text-xs font-bold uppercase tracking-[0.18em]">
-              Industries We Serve
+            <div className="flex items-center text-[11px] font-semibold uppercase tracking-[0.24em] text-slate-500">
+              <span className="eyebrow-rule" /> Industries we serve
             </div>
-            <h2 className="mt-4 font-display text-4xl md:text-5xl font-bold tracking-tight text-slate-900 leading-tight max-w-3xl">
-              Trusted across India’s most <span className="gradient-text">demanding industries.</span>
+            <h2 className="mt-4 font-display text-4xl md:text-5xl font-bold tracking-tight text-[#0B1F3A] leading-[1.1] max-w-3xl">
+              Trusted across India&apos;s most demanding industries.
             </h2>
           </div>
           <p className="text-slate-600 max-w-md text-lg">
@@ -30,18 +30,18 @@ const Industries = () => {
               viewport={{ once: true, margin: "-60px" }}
               transition={{ duration: 0.5, delay: (i % 4) * 0.06 }}
               data-testid={`industry-card-${i}`}
-              className="group relative aspect-[4/5] overflow-hidden rounded-2xl border border-slate-100 shadow-premium"
+              className="group relative aspect-[4/5] overflow-hidden rounded-xl border border-slate-100 shadow-card"
             >
               <img
                 src={ind.img}
                 alt={ind.name}
                 loading="lazy"
-                className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
+                className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/30 to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#0B1F3A]/90 via-[#0B1F3A]/30 to-transparent" />
               <div className="absolute inset-x-0 bottom-0 p-5">
-                <h3 className="font-display text-xl font-bold text-white">{ind.name}</h3>
-                <div className="mt-2 inline-flex items-center gap-1 text-xs font-semibold uppercase tracking-[0.18em] text-[#FF8C00]">
+                <h3 className="font-display text-lg font-semibold text-white">{ind.name}</h3>
+                <div className="mt-1.5 inline-flex items-center gap-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-white/85">
                   Get a Quote →
                 </div>
               </div>

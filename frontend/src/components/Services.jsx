@@ -9,11 +9,11 @@ const Services = () => {
       <div className="mx-auto max-w-7xl px-4 md:px-8">
         <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-14">
           <div>
-            <div className="inline-flex items-center px-3 py-1 rounded-full bg-[#FFF3E5] text-[#FF8C00] text-xs font-bold uppercase tracking-[0.18em]">
-              Services
+            <div className="flex items-center text-[11px] font-semibold uppercase tracking-[0.24em] text-slate-500">
+              <span className="eyebrow-rule" /> Services
             </div>
-            <h2 className="mt-4 font-display text-4xl md:text-5xl font-bold tracking-tight text-slate-900 leading-tight max-w-3xl">
-              End-to-end transportation, <span className="gradient-text">tailored to your business.</span>
+            <h2 className="mt-4 font-display text-4xl md:text-5xl font-bold tracking-tight text-[#0B1F3A] leading-[1.1] max-w-3xl">
+              End-to-end transportation, tailored to your business.
             </h2>
           </div>
           <p className="text-slate-600 max-w-md text-lg">
@@ -30,17 +30,17 @@ const Services = () => {
               viewport={{ once: true, margin: "-80px" }}
               transition={{ duration: 0.5, delay: (i % 3) * 0.08 }}
               data-testid={`service-card-${i}`}
-              className="group relative overflow-hidden rounded-3xl border border-slate-100 bg-white p-8 shadow-premium transition-all duration-300 hover:-translate-y-1 hover:shadow-premium-hover hover:border-[#0052CC]/20"
+              className="group relative overflow-hidden rounded-xl border border-slate-100 bg-white p-7 shadow-card transition-all duration-300 hover:-translate-y-1 hover:shadow-card-hover"
             >
               <div className="absolute top-6 right-6 opacity-0 -translate-x-2 transition-all duration-300 group-hover:opacity-100 group-hover:translate-x-0">
-                <ArrowUpRight className="h-5 w-5 text-[#0052CC]" />
+                <ArrowUpRight className="h-5 w-5 text-[#F58220]" />
               </div>
-              <span className="inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-[#E5F0FF] text-[#0052CC] transition-all duration-300 group-hover:bg-[#0052CC] group-hover:text-white">
-                <Icon className="h-7 w-7" />
+              <span className="inline-flex h-11 w-11 items-center justify-center rounded-md bg-slate-50 text-[#0B1F3A] border border-slate-100 transition-all duration-300 group-hover:bg-[#0B1F3A] group-hover:text-white group-hover:border-[#0B1F3A]">
+                <Icon className="h-5 w-5" />
               </span>
-              <h3 className="mt-6 font-display text-xl font-semibold text-slate-900">{title}</h3>
-              <p className="mt-3 text-slate-600 leading-relaxed">{desc}</p>
-              <div className="mt-6 h-[2px] w-12 bg-gradient-to-r from-[#0052CC] to-[#FF8C00] transition-all duration-300 group-hover:w-24" />
+              <h3 className="mt-6 font-display text-[19px] font-semibold text-[#0B1F3A]">{title}</h3>
+              <p className="mt-2.5 text-slate-600 leading-relaxed text-[15px]">{desc}</p>
+              <div className="mt-6 h-px w-10 bg-[#F58220] transition-all duration-300 group-hover:w-16" />
             </motion.div>
           ))}
         </div>
