@@ -94,11 +94,14 @@ const QuoteForm = () => {
           </div>
 
           <div className="mt-8 rounded-xl bg-[#0B1F3A] text-white p-6">
-            <div className="text-[11px] font-semibold uppercase tracking-[0.22em] text-white/60">Direct Line</div>
-            <a href={`tel:${COMPANY.phone}`} className="mt-2 block font-display text-2xl font-bold">
+            <div className="text-[11px] font-semibold uppercase tracking-[0.22em] text-white/60">Direct Lines</div>
+            <a href={`tel:${COMPANY.phone.replace(/\s+/g, "")}`} className="mt-2 block font-display text-2xl font-bold hover:text-[#F58220] transition">
               {COMPANY.phone}
             </a>
-            <div className="text-sm text-white/70 mt-1">{COMPANY.hq}</div>
+            <a href={`tel:${COMPANY.phoneAlt.replace(/\s+/g, "")}`} className="mt-1 block font-display text-xl font-semibold text-white/85 hover:text-[#F58220] transition">
+              {COMPANY.phoneAlt}
+            </a>
+            <div className="text-sm text-white/70 mt-2">{COMPANY.hq}</div>
           </div>
         </motion.div>
 

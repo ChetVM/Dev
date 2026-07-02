@@ -4,6 +4,7 @@ import { ArrowRight, PhoneCall } from "lucide-react";
 import { STATS } from "@/data/content";
 
 const Counter = ({ to, suffix = "+", isText = false, duration = 1600 }) => {
+  const numericTo = typeof to === "number" ? to : 0;
   const [val, setVal] = useState(0);
   const ref = useRef(null);
   const started = useRef(false);
@@ -20,7 +21,7 @@ const Counter = ({ to, suffix = "+", isText = false, duration = 1600 }) => {
           const tick = (now) => {
             const p = Math.min(1, (now - start) / duration);
             const eased = 1 - Math.pow(1 - p, 3);
-            setVal(Math.floor(eased * to));
+            setVal(Math.floor(eased * numericTo));
             if (p < 1) requestAnimationFrame(tick);
           };
           requestAnimationFrame(tick);
@@ -29,7 +30,7 @@ const Counter = ({ to, suffix = "+", isText = false, duration = 1600 }) => {
     }, { threshold: 0.4 });
     obs.observe(el);
     return () => obs.disconnect();
-  }, [to, duration, isText]);
+  }, [numericTo, duration, isText]);
 
   return (
     <span ref={ref} className="tabular-nums">
@@ -67,7 +68,7 @@ const Hero = () => {
           className="inline-flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.24em] text-white/70"
         >
           <span className="eyebrow-rule bg-[#F58220]" />
-          PAN India · Transport Aggregator · Est. Chandrapur
+          Since 25 Years · Chandrapur, Maharashtra · Pan India
         </motion.div>
 
         <motion.h1
@@ -76,10 +77,10 @@ const Hero = () => {
           transition={{ duration: 0.7, delay: 0.05 }}
           className="mt-6 max-w-4xl font-display text-[44px] sm:text-5xl md:text-6xl lg:text-[72px] font-bold leading-[1.02] tracking-[-0.03em] text-white"
         >
-          Reliable logistics
+          Delivering Trust.
           <br />
-          solutions across{" "}
-          <span className="font-serif-accent text-white/95">India.</span>
+          Moving India&apos;s{" "}
+          <span className="font-serif-accent text-white/95">Paper Supply Chain.</span>
         </motion.h1>
 
         <motion.p
@@ -88,9 +89,9 @@ const Hero = () => {
           transition={{ duration: 0.7, delay: 0.15 }}
           className="mt-7 max-w-2xl text-[17px] md:text-lg text-white/75 leading-relaxed"
         >
-          From Chandrapur to every corner of India, Pramanik Logistics arranges safe,
-          on-time transportation through a verified network of trusted transport partners —
-          for the country&apos;s most demanding industries.
+          For over 25 years, Pramanik Logistics has been supplying paper from
+          Ballarpur Paper Mill to customers across India — through a trusted
+          network of transport partners committed to safe, on-time delivery.
         </motion.p>
 
         <motion.div
@@ -108,12 +109,12 @@ const Hero = () => {
             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
           </a>
           <a
-            href="tel:+919876543210"
+            href="tel:+919923888616"
             data-testid="hero-call-now-button"
             className="inline-flex items-center gap-2 rounded-md border border-white/25 px-7 py-3.5 text-[15px] font-semibold text-white transition-all hover:bg-white hover:text-[#0B1F3A]"
           >
             <PhoneCall className="h-4 w-4" />
-            Call Now
+            Call +91 9923 888 616
           </a>
         </motion.div>
 
@@ -131,7 +132,7 @@ const Hero = () => {
                 data-testid={`hero-stat-${i}`}
                 className="bg-[#0B1F3A]/60 backdrop-blur-sm p-6 md:p-7"
               >
-                <div className="font-display text-3xl md:text-[42px] font-bold text-white leading-none tracking-tight">
+                <div className={`font-display font-bold text-white leading-none tracking-tight ${s.isText ? "text-2xl md:text-[30px]" : "text-3xl md:text-[42px]"}`}>
                   <Counter to={s.value} suffix={s.suffix} isText={s.isText} />
                 </div>
                 <div className="mt-3 text-[11px] font-medium uppercase tracking-[0.18em] text-white/60">

@@ -20,12 +20,15 @@ import {
 export const COMPANY = {
   name: "Pramanik Logistics",
   short: "Pramanik",
-  tagline: "Delivering Trust Across India",
+  tagline: "Delivering Trust Across India Since 25 Years",
   hq: "Chandrapur, Maharashtra, India",
-  phone: "+91 98765 43210",
-  whatsapp: "+91 98765 43210",
-  email: "info@pramaniklogistics.com",
-  address: "Pramanik Logistics, Main Road, Chandrapur, Maharashtra 442401, India",
+  phone: "+91 9923888616",
+  phoneAlt: "+91 8329512878",
+  whatsapp: "+91 9923888616",
+  email: "contact@pramaniklogistics.in",
+  address: "Pramanik Logistics, Chandrapur, Maharashtra 442401, India",
+  owners: ["Vikas Mohitkar", "Subhash Paunkar"],
+  since: 25,
 };
 
 export const NAV = [
@@ -39,22 +42,21 @@ export const NAV = [
 ];
 
 export const STATS = [
-  { value: 5000, suffix: "+", label: "Successful Deliveries" },
-  { value: 100, suffix: "+", label: "Transport Partners" },
-  { value: 28, suffix: "+", label: "States Covered" },
-  { value: 24, suffix: "×7", label: "Customer Support", isText: true },
+  { value: 25, suffix: "+", label: "Years of Experience" },
+  { value: "Pan India", suffix: "", label: "Transportation Reach", isText: true },
+  { value: 100, suffix: "+", label: "Trusted Transport Partners" },
+  { value: "Reliable", suffix: "", label: "On-Time Deliveries", isText: true },
 ];
 
 export const SERVICES = [
-  { icon: Truck, title: "Full Truck Load (FTL)", desc: "Dedicated trucks for high-volume shipments delivered directly without intermediate stops." },
-  { icon: Package, title: "Part Truck Load (PTL)", desc: "Cost-effective shared loading for small-to-mid consignments across PAN India routes." },
-  { icon: Factory, title: "Industrial Transportation", desc: "Specialised movement of industrial raw materials and finished goods for factories." },
-  { icon: Wrench, title: "Machinery Transportation", desc: "Heavy machinery moves on flatbeds, low-beds and trailers with end-to-end coordination." },
-  { icon: Wheat, title: "Agricultural Goods", desc: "Timely transport of grains, produce and farm inputs with care for perishability." },
-  { icon: HardHat, title: "Construction Material", desc: "Steel, cement, bricks and aggregates moved reliably to project sites on schedule." },
-  { icon: Container, title: "Container Transportation", desc: "20ft/40ft container movement between ICDs, ports and inland project locations." },
-  { icon: Zap, title: "Express Delivery", desc: "Time-critical priority lanes for urgent deliveries with active route monitoring." },
-  { icon: ShieldCheck, title: "Dedicated Vehicle Arrangement", desc: "Reserved trucks under exclusive use for recurring routes and project assignments." },
+  { icon: Package, title: "Paper Transportation", desc: "Our core specialty for 25+ years — safe, timely dispatch of paper from Ballarpur Paper Mill to customers across India." },
+  { icon: Truck, title: "Full Truck Load (FTL)", desc: "Dedicated trucks for high-volume shipments delivered point-to-point without intermediate stops." },
+  { icon: Container, title: "Part Load Transportation", desc: "Cost-effective shared loading for small-to-mid consignments across PAN India routes." },
+  { icon: Network, title: "Transport Aggregation", desc: "Access to a curated fleet network — the right vehicle matched to your consignment at market-best rates." },
+  { icon: ShieldCheck, title: "Dedicated Truck Arrangement", desc: "Reserved vehicles under exclusive use for recurring lanes and long-term project assignments." },
+  { icon: Factory, title: "Industrial Goods Transportation", desc: "Specialised movement of industrial raw materials and finished goods for factories and plants." },
+  { icon: Wheat, title: "Pan India Logistics", desc: "Deliveries across every state and major town in India through our long-standing partner network." },
+  { icon: Zap, title: "On-Time Delivery Coordination", desc: "Proactive tracking, ETA management and exception handling by our dedicated coordination desk." },
 ];
 
 export const TRUCKS = [
@@ -71,13 +73,13 @@ export const TRUCKS = [
 ];
 
 export const WHY_US = [
-  { icon: MapPin, title: "PAN India Coverage", desc: "Active partner network across 28+ states and union territories." },
-  { icon: Wallet, title: "Affordable Pricing", desc: "Best market rates negotiated through our transport aggregation model." },
-  { icon: Network, title: "Trusted Transport Network", desc: "Verified, experienced fleet partners with proven on-road history." },
-  { icon: Headphones, title: "24×7 Customer Support", desc: "Always-on coordination, status updates and exception handling." },
-  { icon: Clock, title: "On-Time Delivery", desc: "Strict SLA monitoring with proactive ETA management and alerts." },
-  { icon: ShieldCheck, title: "Safe Transportation", desc: "Secure handling and route discipline for damage-free deliveries." },
-  { icon: PhoneCall, title: "Quick Response", desc: "Quote turnaround within hours and instant assistance on call." },
+  { icon: Clock, title: "25 Years of Experience", desc: "Two and a half decades of moving paper and industrial goods across India with an unbroken track record." },
+  { icon: Network, title: "Trusted Transport Network", desc: "Long-standing relationships with verified, experienced fleet operators throughout the country." },
+  { icon: ShieldCheck, title: "Safe Transportation", desc: "Careful handling and route discipline that keep consignments damage-free from pickup to delivery." },
+  { icon: Headphones, title: "Transparent Communication", desc: "Clear pricing, honest ETAs and regular updates — no surprises during transit." },
+  { icon: PhoneCall, title: "Dedicated Support", desc: "A committed coordination desk that stays with your shipment from inquiry to unloading." },
+  { icon: MapPin, title: "Reliable Delivery", desc: "Consistent on-time performance for repeat customers across Ballarpur paper and industrial sectors." },
+  { icon: Wallet, title: "Professional Coordination", desc: "Experienced operations team handles documentation, loading and driver briefing end-to-end." },
 ];
 
 export const INDUSTRIES = [
@@ -99,8 +101,8 @@ export const PROCESS = [
 ];
 
 export const TESTIMONIALS = [
-  { name: "Rajesh Sharma", role: "Procurement Head", company: "Bharat Steel Industries Pvt. Ltd.", industry: "Steel", quote: "Pramanik Logistics has been our go-to partner for moving steel coils across India. Their on-time delivery and competitive pricing are unmatched." },
-  { name: "Suresh Patel", role: "Operations Manager", company: "Shree Cement Works", industry: "Cement", quote: "We move thousands of tonnes of cement every month. Pramanik’s coordination and trusted network keep our project sites supplied without delays." },
+  { name: "Rajesh Sharma", role: "Procurement Head", company: "Regional Paper Distributor", industry: "Paper Trade", quote: "Pramanik has been our trusted transport partner for Ballarpur paper for over a decade. On-time delivery and honest pricing — every single dispatch." },
+  { name: "Suresh Patel", role: "Operations Manager", company: "Shree Cement Works", industry: "Cement", quote: "We move thousands of tonnes every month. Pramanik&rsquo;s coordination and trusted network keep our project sites supplied without delays." },
   { name: "Anita Deshmukh", role: "Founder", company: "Vidarbha Agro Traders", industry: "Agriculture", quote: "From cotton bales to grains, every consignment reaches safely. Their team genuinely understands the urgency of agricultural goods." },
   { name: "Vikram Singh", role: "Site Engineer", company: "Mahalakshmi Constructions", industry: "Construction", quote: "Sand, aggregates, TMT bars — they arrange the right truck quickly every single time. We always get realistic rates and zero excuses." },
   { name: "Priya Iyer", role: "Supply Chain Lead", company: "Sundar Retail Mart", industry: "Retail", quote: "Their 24×7 desk has saved us multiple times. PTL services across our regional warehouses are dependable and well-tracked." },
@@ -110,16 +112,16 @@ export const TESTIMONIALS = [
 ];
 
 export const FAQS = [
-  { q: "Do you provide logistics services across India?", a: "Yes. We operate PAN India through our verified transport partner network and arrange trucks for every state and union territory in India." },
-  { q: "Do you own the trucks?", a: "No. Pramanik Logistics is a transport aggregator. We arrange the most suitable truck for your consignment through our trusted partner network." },
-  { q: "How can I request a quote?", a: "Fill the Quote Request form on this website, call us, or share details on WhatsApp. Our team typically responds within a few hours." },
-  { q: "What are your delivery timelines?", a: "Timelines depend on the route, distance and truck type. We share a realistic ETA along with the quote and proactively manage transit." },
-  { q: "What are the payment terms?", a: "We offer flexible terms — advance, on-loading, on-delivery or credit options for verified corporate customers, depending on the engagement." },
-  { q: "What types of goods do you transport?", a: "Industrial goods, machinery, steel, cement, agricultural produce, construction material, containers, retail consignments and more." },
-  { q: "Are the goods insured and safe in transit?", a: "Transit insurance can be arranged on request. All partners are verified for documentation and on-road safety practices." },
+  { q: "How long has Pramanik Logistics been operating?", a: "Over 25 years. We are based in Chandrapur, Maharashtra, and have been supplying paper from Ballarpur Paper Mill to customers across India through our trusted transport network." },
+  { q: "Do you specialise in paper transportation?", a: "Yes — paper transportation from Ballarpur Paper Mill is our core specialty. We also arrange FTL, part-load and industrial goods movement across India." },
+  { q: "Do you provide logistics services across India?", a: "Yes. We operate PAN India through our long-standing transport partner network and arrange trucks for every state and major town in India." },
+  { q: "Do you own the trucks?", a: "No. Pramanik Logistics is a transport aggregator. We arrange the most suitable truck for your consignment through our trusted, verified partner network." },
+  { q: "How can I request a quote?", a: "Fill the Quote Request form on this website, call us on +91 9923888616 / +91 8329512878, or reach out on WhatsApp. Our team typically responds within a few hours." },
+  { q: "What are your delivery timelines?", a: "Timelines depend on the route, distance and truck type. We share a realistic ETA along with the quote and proactively manage transit updates." },
+  { q: "What are the payment terms?", a: "We offer flexible terms — advance, on-loading, on-delivery or credit options for regular corporate customers, depending on the engagement." },
+  { q: "What types of goods do you transport?", a: "Paper, industrial goods, machinery, steel, cement, agricultural produce, construction material and containerised freight." },
   { q: "Will I get tracking updates?", a: "Yes. Our coordination desk shares regular status updates and proactively informs you of any change in ETA." },
-  { q: "Is customer support available 24×7?", a: "Yes. Our customer support and dispatch desk operate round the clock, including weekends and holidays." },
-  { q: "Can you handle bulk and recurring shipments?", a: "Absolutely. We design dedicated vehicle plans and route contracts for high-volume, recurring movements with predictable pricing." },
+  { q: "Can you handle bulk and recurring shipments?", a: "Absolutely. We design dedicated vehicle plans and route contracts for high-volume, recurring paper and industrial movements with predictable pricing." },
 ];
 
 export const TRUCK_OPTIONS = [

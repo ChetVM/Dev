@@ -75,7 +75,11 @@ const Footer = () => {
               </li>
               <li className="flex items-center gap-3 text-slate-400">
                 <Phone className="h-4 w-4 text-[#F58220]" />
-                <a href={`tel:${COMPANY.phone}`} className="hover:text-white">{COMPANY.phone}</a>
+                <a href={`tel:${COMPANY.phone.replace(/\s+/g, "")}`} className="hover:text-white">{COMPANY.phone}</a>
+              </li>
+              <li className="flex items-center gap-3 text-slate-400">
+                <Phone className="h-4 w-4 text-[#F58220]" />
+                <a href={`tel:${COMPANY.phoneAlt.replace(/\s+/g, "")}`} className="hover:text-white">{COMPANY.phoneAlt}</a>
               </li>
               <li className="flex items-center gap-3 text-slate-400">
                 <Mail className="h-4 w-4 text-[#F58220]" />

@@ -4,7 +4,7 @@ import { Phone, Mail, MapPin, MessageCircle, ArrowUpRight } from "lucide-react";
 import { COMPANY } from "@/data/content";
 
 const channels = (whatsappDigits) => [
-  { icon: Phone, label: "Phone", value: COMPANY.phone, href: `tel:${COMPANY.phone.replace(/\s+/g, "")}`, tone: "bg-[#0B1F3A] text-white" },
+  { icon: Phone, label: "Phone", value: `${COMPANY.phone}  ·  ${COMPANY.phoneAlt}`, href: `tel:${COMPANY.phone.replace(/\s+/g, "")}`, tone: "bg-[#0B1F3A] text-white" },
   { icon: Mail, label: "Email", value: COMPANY.email, href: `mailto:${COMPANY.email}`, tone: "bg-[#0B1F3A] text-white" },
   { icon: MessageCircle, label: "WhatsApp", value: COMPANY.whatsapp, href: `https://wa.me/${whatsappDigits}`, tone: "bg-emerald-700 text-white" },
   { icon: MapPin, label: "Office", value: COMPANY.hq, href: "#contact-map", tone: "bg-[#F58220] text-white" },

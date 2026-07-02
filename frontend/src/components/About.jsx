@@ -27,15 +27,10 @@ const About = () => {
             built on relationships — not assets.
           </h2>
           <p className="mt-6 text-slate-600 text-lg leading-relaxed">
-            Pramanik Logistics is headquartered in Chandrapur, Maharashtra, and provides safe,
-            reliable transportation services across India through a curated network of verified
-            transport partners. We don’t own trucks — we own outcomes. Every shipment is matched
-            with the right vehicle at the right price, coordinated end-to-end by our team.
+            Pramanik Logistics is one of the leading transport aggregators based in Chandrapur, Maharashtra. For more than <strong className="text-[#0B1F3A]">25 years</strong>, we have been supplying paper from <strong className="text-[#0B1F3A]">Ballarpur Paper Mill</strong> to customers across India through our trusted network of transport partners.
           </p>
           <p className="mt-4 text-slate-600 text-lg leading-relaxed">
-            From steel coils and cement to agricultural produce, machinery and retail consignments,
-            our model gives you the flexibility of asset-light logistics with the reliability of an
-            enterprise-grade operation.
+            Our biggest strength lies in long-standing market relationships, transparent communication, and dependable logistics solutions. Led by <strong className="text-[#0B1F3A]">Vikas Mohitkar</strong> and <strong className="text-[#0B1F3A]">Subhash Paunkar</strong>, we arrange the right truck at the right price — coordinated end-to-end by our experienced team.
           </p>
 
           <div className="mt-8 grid grid-cols-2 gap-4">
@@ -67,14 +62,14 @@ const About = () => {
             <div className="absolute inset-0 bg-gradient-to-t from-[#0B1F3A]/25 via-transparent to-transparent" />
           </div>
           <div className="absolute -bottom-6 -left-4 md:-left-10 w-[260px] rounded-lg bg-white p-5 shadow-card-hover border border-slate-100">
-            <div className="text-[11px] font-semibold uppercase tracking-[0.22em] text-slate-500">On-Time</div>
-            <div className="mt-1 font-display text-3xl font-bold text-[#0B1F3A]">98.6%</div>
-            <div className="text-sm text-slate-500 mt-1">SLA adherence across PAN India routes</div>
+            <div className="text-[11px] font-semibold uppercase tracking-[0.22em] text-slate-500">Since</div>
+            <div className="mt-1 font-display text-3xl font-bold text-[#0B1F3A]">25+ Years</div>
+            <div className="text-sm text-slate-500 mt-1">Moving paper from Ballarpur across India</div>
           </div>
           <div className="absolute -top-6 -right-4 md:-right-10 w-[220px] rounded-lg bg-[#0B1F3A] p-5 shadow-card-hover text-white">
             <div className="text-[11px] font-semibold uppercase tracking-[0.22em] text-white/60">Network</div>
             <div className="mt-1 font-display text-3xl font-bold">100+</div>
-            <div className="text-sm text-white/70 mt-1">Verified transport partners</div>
+            <div className="text-sm text-white/70 mt-1">Trusted transport partners</div>
           </div>
         </motion.div>
       </div>
