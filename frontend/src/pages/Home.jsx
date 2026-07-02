@@ -7,8 +7,8 @@ import Fleet from "@/components/Fleet";
 import WhyChooseUs from "@/components/WhyChooseUs";
 import Industries from "@/components/Industries";
 import Process from "@/components/Process";
+import Timeline from "@/components/Timeline";
 import QuoteForm from "@/components/QuoteForm";
-import Testimonials from "@/components/Testimonials";
 import FAQ from "@/components/FAQ";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
@@ -19,13 +19,13 @@ const Home = () => {
       <Header />
       <Hero />
       <About />
+      <Timeline />
       <Services />
       <Fleet />
       <WhyChooseUs />
       <Industries />
       <Process />
       <QuoteForm />
-      <Testimonials />
       <FAQ />
       <Contact />
       <Footer />

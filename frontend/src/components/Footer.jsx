@@ -20,9 +20,15 @@ const Footer = () => {
             <Logo variant="light" />
             <p className="mt-5 text-slate-400 leading-relaxed max-w-md">
               Pramanik Logistics is a trusted transport aggregator based in Chandrapur, Maharashtra,
-              providing safe, fast and reliable logistics services across India through a verified
-              partner network.
+              specialising in paper transportation from Ballarpur Paper Mill and industrial logistics
+              across India for over 25 years.
             </p>
+            <div className="mt-6 text-[12px] font-semibold uppercase tracking-[0.22em] text-white/50">
+              Founders
+            </div>
+            <div className="mt-2 text-slate-300 font-medium">
+              Vikas Mohitkar &nbsp;·&nbsp; Subhash Paunkar
+            </div>
             <div className="mt-6 flex items-center gap-2">
               {socials.map(({ icon: Icon, href, label }) => (
                 <a
@@ -84,6 +90,11 @@ const Footer = () => {
               <li className="flex items-center gap-3 text-slate-400">
                 <Mail className="h-4 w-4 text-[#F58220]" />
                 <a href={`mailto:${COMPANY.email}`} className="hover:text-white">{COMPANY.email}</a>
+              </li>
+              <li className="pt-3 mt-2 border-t border-white/10">
+                <div className="text-[11px] font-semibold uppercase tracking-[0.22em] text-white/50">Business Hours</div>
+                <div className="mt-1.5 text-slate-300">Mon – Sat &nbsp;·&nbsp; 9:00 AM – 8:00 PM</div>
+                <div className="text-slate-500 text-sm">Sunday: On call</div>
               </li>
             </ul>
           </div>

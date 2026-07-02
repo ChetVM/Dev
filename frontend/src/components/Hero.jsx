@@ -75,12 +75,12 @@ const Hero = () => {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.05 }}
-          className="mt-6 max-w-4xl font-display text-[44px] sm:text-5xl md:text-6xl lg:text-[72px] font-bold leading-[1.02] tracking-[-0.03em] text-white"
+          className="mt-6 max-w-4xl font-display text-[44px] sm:text-5xl md:text-6xl lg:text-[68px] font-bold leading-[1.05] tracking-[-0.03em] text-white"
         >
-          Delivering Trust.
+          Moving India&apos;s Paper Supply Chain{" "}
+          <span className="font-serif-accent text-white/95">with Trust</span>
           <br />
-          Moving India&apos;s{" "}
-          <span className="font-serif-accent text-white/95">Paper Supply Chain.</span>
+          for Over 25 Years.
         </motion.h1>
 
         <motion.p

@@ -49,14 +49,13 @@ export const STATS = [
 ];
 
 export const SERVICES = [
-  { icon: Package, title: "Paper Transportation", desc: "Our core specialty for 25+ years — safe, timely dispatch of paper from Ballarpur Paper Mill to customers across India." },
+  { icon: Package, title: "Paper Transportation", desc: "Our 25-year core specialty — safe, timely dispatch of paper from Ballarpur Paper Mill to customers across India." },
   { icon: Truck, title: "Full Truck Load (FTL)", desc: "Dedicated trucks for high-volume shipments delivered point-to-point without intermediate stops." },
-  { icon: Container, title: "Part Load Transportation", desc: "Cost-effective shared loading for small-to-mid consignments across PAN India routes." },
-  { icon: Network, title: "Transport Aggregation", desc: "Access to a curated fleet network — the right vehicle matched to your consignment at market-best rates." },
-  { icon: ShieldCheck, title: "Dedicated Truck Arrangement", desc: "Reserved vehicles under exclusive use for recurring lanes and long-term project assignments." },
-  { icon: Factory, title: "Industrial Goods Transportation", desc: "Specialised movement of industrial raw materials and finished goods for factories and plants." },
-  { icon: Wheat, title: "Pan India Logistics", desc: "Deliveries across every state and major town in India through our long-standing partner network." },
-  { icon: Zap, title: "On-Time Delivery Coordination", desc: "Proactive tracking, ETA management and exception handling by our dedicated coordination desk." },
+  { icon: Container, title: "Part Load Transportation", desc: "Cost-effective shared loading for small-to-mid consignments across our PAN India network." },
+  { icon: Factory, title: "Industrial Logistics", desc: "Specialised movement of industrial raw materials and finished goods for factories and plants." },
+  { icon: ShieldCheck, title: "Truck Arrangement", desc: "The right vehicle for your consignment — arranged from our verified fleet on demand." },
+  { icon: Network, title: "Transport Aggregation", desc: "Access to 100+ trusted transport partners with market-best pricing and end-to-end coordination." },
+  { icon: Wheat, title: "Pan India Transportation", desc: "Deliveries to every state and major town in India through long-standing partner relationships." },
 ];
 
 export const TRUCKS = [
@@ -94,10 +93,18 @@ export const INDUSTRIES = [
 ];
 
 export const PROCESS = [
-  { step: "01", title: "Customer Sends Inquiry", desc: "Share pickup, delivery, goods and timeline via form or call." },
-  { step: "02", title: "We Arrange Best Truck", desc: "Our team matches the right truck and partner at the best price." },
-  { step: "03", title: "Goods Pickup", desc: "Truck arrives on schedule; goods are loaded with proper handling." },
-  { step: "04", title: "Safe Delivery", desc: "Live coordination ensures on-time, damage-free final delivery." },
+  { step: "01", title: "Requirement Discussion", desc: "Share pickup, delivery, goods and timeline — over call, WhatsApp or the quote form." },
+  { step: "02", title: "Truck Arrangement", desc: "Our team matches the right vehicle from our trusted partner network at the best price." },
+  { step: "03", title: "Safe Pickup", desc: "The truck arrives on schedule; goods are loaded and secured with proper handling." },
+  { step: "04", title: "On-Time Delivery", desc: "Coordinated transit with regular updates ensures on-time, damage-free final delivery." },
+];
+
+export const TIMELINE = [
+  { year: "1999", title: "Founded in Chandrapur", desc: "Vikas Mohitkar and Subhash Paunkar establish Pramanik Logistics with a focus on paper transportation." },
+  { year: "2005", title: "Ballarpur Paper Mill Partnership", desc: "Long-term partnership begins for dispatch of paper across Maharashtra and neighbouring states." },
+  { year: "2012", title: "Pan India Network", desc: "Expanded transport partner network to cover every major state and industrial town in India." },
+  { year: "2018", title: "Industrial Logistics Expansion", desc: "Added FTL, part-load and industrial goods movement for manufacturing and packaging clients." },
+  { year: "2024", title: "100+ Trusted Partners", desc: "Crossed 100 verified transport partners — reinforcing on-time delivery across every corner of India." },
 ];
 
 export const TESTIMONIALS = [
