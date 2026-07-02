@@ -1,3 +1,5 @@
 {
-  "env_image_name": "fastapi_react_mongo_shadcn_base_image_cloud_arm:release-26062026-1"
+  "env_image_name": "fastapi_react_mongo_shadcn_base_image_cloud_arm:release-26062026-1",
+  "job_id": "bf81f140-2b9e-4c46-b8c4-26f7c1f53396",
+  "created_at": "2026-07-02T18:34:06.655052+00:00Z"
 }

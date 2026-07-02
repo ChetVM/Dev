@@ -82,14 +82,13 @@ export const WHY_US = [
 ];
 
 export const INDUSTRIES = [
-  { name: "Steel", img: "https://images.unsplash.com/photo-1581093588401-fbb62a02f120?w=900&q=80" },
-  { name: "Cement", img: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=900&q=80" },
-  { name: "Agriculture", img: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=900&q=80" },
-  { name: "Retail", img: "https://images.unsplash.com/photo-1542838132-92c53300491e?w=900&q=80" },
+  { name: "Paper Manufacturers", img: "https://images.unsplash.com/photo-1586074299757-dc655f18518c?w=900&q=80" },
+  { name: "Paper Mills", img: "https://images.unsplash.com/photo-1601636440323-2d9c56e0d68b?w=900&q=80" },
+  { name: "Packaging Industry", img: "https://images.unsplash.com/photo-1607166452427-7e4477079cb9?w=900&q=80" },
   { name: "Manufacturing", img: "https://images.unsplash.com/photo-1496247749665-49cf5b1022e9?w=900&q=80" },
-  { name: "Automobile", img: "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=900&q=80" },
-  { name: "Electronics", img: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=900&q=80" },
-  { name: "Pharmaceutical", img: "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=900&q=80" },
+  { name: "Industrial Goods", img: "https://images.unsplash.com/photo-1581093588401-fbb62a02f120?w=900&q=80" },
+  { name: "Warehousing", img: "https://images.unsplash.com/photo-1553413077-190dd305871c?w=900&q=80" },
+  { name: "FMCG Distribution", img: "https://images.unsplash.com/photo-1542838132-92c53300491e?w=900&q=80" },
 ];
 
 export const PROCESS = [
